@@ -1,4 +1,4 @@
-# thermalCamTests
+# Thermal Cam Tests for Polar Research Design, Greenland
 
 Test scripts for a low-resolution thermal camera (the MLX90640, 32×24 pixels) on a single-board computer, made for a Greenland project in 2024.
 
