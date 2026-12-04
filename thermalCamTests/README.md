@@ -1,0 +1,22 @@
+# thermalCamTests
+
+Test scripts for a low-resolution thermal camera (the MLX90640, 32×24 pixels) on a single-board computer, made for a Greenland project in 2024.
+
+| Script | What it does |
+|---|---|
+| `thermalCamTest.py` | Shows a live false-colour thermal image with a temperature scale and prints the frame rate |
+| `therm_timelapse.py` | Same live view, and also saves a JPG of the thermal image every 60 seconds (a thermal timelapse) |
+
+## Hardware
+
+- MLX90640 thermal camera breakout (for example Adafruit's), connected over I²C (SDA/SCL)
+- Raspberry Pi or another board supported by Adafruit Blinka
+
+## Setup
+
+```bash
+pip install adafruit-circuitpython-mlx90640 adafruit-blinka numpy matplotlib
+python3 thermalCamTest.py
+```
+
+Enable I²C on the Pi first (`sudo raspi-config` → Interface Options → I2C). Both scripts read at 4 Hz, retry a few times on read errors, and rescale the colour range to each frame's minimum and maximum temperature. Change `save_interval` in `therm_timelapse.py` to save more or less often.
