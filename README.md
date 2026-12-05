@@ -1,6 +1,6 @@
 # Thermal Cam Tests for Polar Research Design, Greenland
 
-Test scripts for a low-resolution thermal camera (the MLX90640, 32×24 pixels) on a single-board computer, made for a Greenland project in 2024.
+Test scripts for a low-resolution thermal camera (the MLX90640, 32×24 pixels) on a single-board computer, prepared in 2024 for Guðrún Havsteen-Mikkelsen to use in Greenland, as preparation for her exhibition [*If in a hole, keep digging*](https://www.arctictoday.com/new-exhibition-by-gudrun-havsteen-mikkelsen/) at Officinet. The exhibition draws on "a decade of field research in the investigation on the mineral adventure in Kalaallit Nunaat (Greenland)", including "sensor instruments that have collected data near extraction industries".
 
 | Script | What it does |
 |---|---|
