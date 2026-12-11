@@ -2,6 +2,8 @@
 
 Test scripts for a low-resolution thermal camera (the MLX90640, 32×24 pixels) on a single-board computer, prepared in 2024 for Guðrún Havsteen-Mikkelsen to use in Greenland, as preparation for her exhibition [*If in a hole, keep digging*](https://www.arctictoday.com/new-exhibition-by-gudrun-havsteen-mikkelsen/) at Officinet. The exhibition draws on "a decade of field research in the investigation on the mineral adventure in Kalaallit Nunaat (Greenland)", including "sensor instruments that have collected data near extraction industries".
 
+![Diagram: an MLX90640 thermal camera (32 × 24 pixels) connects over I²C to a Raspberry Pi, which reads 4 frames a second; thermalCamTest.py shows a live false-colour image, and therm_timelapse.py does the same and saves a JPG every 60 seconds](docs/thermal-cam-diagram.svg)
+
 | Script | What it does |
 |---|---|
 | `thermalCamTest.py` | Shows a live false-colour thermal image with a temperature scale and prints the frame rate |
